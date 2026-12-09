@@ -29,12 +29,8 @@ Your Salesforce credentials are already configured in `server/.env`:
 - `SF_CLIENT_ID` and `SF_CLIENT_SECRET`
 - `SF_REDIRECT_URI=http://localhost:4000/auth/callback`
 
-## Install & Run
-From the project root (`c:\Users\Surendra Ponna\Desktop\project\CV`):
 
 ```powershell
 npm run install:all
 npm run dev
 ```
-
-Then open **http://localhost:5173** in your browser and click **Login with Salesforce**.
